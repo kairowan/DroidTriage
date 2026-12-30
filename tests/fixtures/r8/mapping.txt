@@ -1,0 +1,11 @@
+# compiler: R8
+# compiler_version: 9.3.16
+# common_typos_disable
+# {"id":"com.android.tools.r8.mapping","version":"2.2"}
+# pg_map_id: 38037247433b13f1c620015fba1466343186b4155b29f9f7a6ee4572e88b6c29
+# pg_map_hash: SHA-256 38037247433b13f1c620015fba1466343186b4155b29f9f7a6ee4572e88b6c29
+sample.checkout.Cart -> a.a:
+# {"id":"sourceFile","fileName":"Cart.java"}
+    1:1:void <init>():3:3 -> <init>
+    1:1:int total(int[]):5:5 -> a
+    1:1:void main(java.lang.String[]):8:8 -> main

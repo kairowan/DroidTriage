@@ -1,0 +1,11 @@
+--------- beginning of system
+03-10 10:12:03.010   401   555 I ActivityManager: Start proc 1730:sample.store.debug/u0a123 for top-activity
+03-10 10:12:03.020  1730  1730 W Cart    : Empty response for 13812345678
+03-10 10:12:03.021  1730  1730 W Cart    : Empty response for 13812345678
+03-10 10:12:03.022  1999  1999 D Other   : unrelated
+03-10 10:12:03.029  1730  1730 E AndroidRuntime: FATAL EXCEPTION: main
+03-10 10:12:03.029  1730  1730 E AndroidRuntime: Process: sample.store.debug, PID: 1730
+03-10 10:12:03.029  1730  1730 E AndroidRuntime: java.lang.RuntimeException: Checkout failed
+03-10 10:12:03.029  1730  1730 E AndroidRuntime:     at android.app.Activity.performCreate(Activity.java:8000)
+03-10 10:12:03.029  1730  1730 E AndroidRuntime: Caused by: java.lang.NullPointerException
+03-10 10:12:03.029  1730  1730 E AndroidRuntime:     at sample.checkout.Cart.total(Cart.kt:5)

@@ -1,0 +1,3 @@
+Exception in thread "main" java.lang.NullPointerException: Cannot read the array length because "<parameter1>" is null
+	at a.a.a(r8-map-id-38037247433b13f1c620015fba1466343186b4155b29f9f7a6ee4572e88b6c29:1)
+	at a.a.main(r8-map-id-38037247433b13f1c620015fba1466343186b4155b29f9f7a6ee4572e88b6c29:1)

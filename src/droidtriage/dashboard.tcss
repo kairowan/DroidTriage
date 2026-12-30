@@ -1,0 +1,27 @@
+Screen { background: #101722; color: #dce6f2; }
+#header { height: 1; background: #203047; }
+#header Static, #filters Static { width: auto; height: 1; }
+#brand { background: #50e3bf; color: #0d2226; text-style: bold; }
+#header #package { width: 1fr; padding-left: 1; text-style: bold; }
+#serial { color: #b2c5da; }
+#panes { height: 1fr; }
+#stream, #inspector { width: 1fr; background: #101722; }
+#stream { margin-right: 1; }
+#inspector { background: #161f2e; }
+#filters, #heading { height: 1; background: #273750; }
+#heading, #level { color: #8dc7ff; text-style: bold; }
+#search { width: 1fr; height: 1; padding: 0 1; border: none; background: #192434; }
+#search:focus { background: #294555; color: #ffffff; }
+#count { color: #bbcadb; }
+#logs, #detail-scroll { height: 1fr; padding: 0 1; scrollbar-size: 1 1; }
+#logs:focus, #detail-scroll:focus { background: #131e2d; }
+#incidents { height: auto; max-height: 6; min-height: 1; padding: 0; border: none; background: #161f2e; scrollbar-size: 1 1; }
+#incidents:focus { border: none; }
+#incidents > .option-list--option-highlighted { background: #293d55; text-style: bold; }
+#incidents:focus > .option-list--option-highlighted { background: #295061; }
+#cause { height: auto; max-height: 3; margin: 1 1 0 1; }
+Tabs { background: #161f2e; }
+Tab { padding: 0 1; }
+Tab.-active { color: #50e3bf; text-style: bold; }
+#detail { width: 1fr; height: auto; }
+#keys { height: 1; background: #203047; color: #dce6f2; padding: 0 1; }

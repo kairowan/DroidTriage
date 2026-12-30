@@ -1,0 +1,29 @@
+name: Verify
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run mypy src
+      - run: uv run pytest -q
+      - run: uv build
+      - name: Smoke test Windows launcher and project-independent MCP registration
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $env:CODEX_HOME = Join-Path $env:RUNNER_TEMP 'DroidTriage test'
+          cmd.exe /d /c 'echo 1|call "Connect Codex.cmd"'
+          if ($LASTEXITCODE -ne 0) { throw "Windows installer failed" }
+          $config = Get-Content (Join-Path $env:CODEX_HOME 'config.toml') -Raw
+          if ($config -notmatch 'workspace-mcp') { throw "Missing MCP registration" }
+          .\.venv\Scripts\python.exe -I -X utf8 -m droidtriage install-codex --remove

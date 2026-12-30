@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.dist/
+dist/
+build/
+*.egg-info/
+.droidtriage/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+
+/tests/fixtures/demo/.codex/
+/tests/fixtures/demo/.mcp.json
